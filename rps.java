@@ -109,7 +109,7 @@ public class rps
                       comp=comp+1;
                   }
                   
-                  else if(r==3)
+                  else if(r==2)
                   {
                       System.out.println("-----------------------");
                       System.out.println("Computer has choosen paper");
